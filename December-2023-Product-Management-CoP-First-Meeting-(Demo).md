@@ -1,4 +1,4 @@
-**December 2023 Product Management CoP First Meeting (Demo) **
+**December 2023 Product Management CoP First Meeting (Demo)**
 
 **_Wednesday, December 6, 2023 | 12:30 – 1:30pm EST_**
 
