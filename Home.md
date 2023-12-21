@@ -11,7 +11,7 @@ The Product Management Community of Practice (PMCoP) brings together government 
 January 2024
 
 ## Past events
-December 2023
+[December 2023](https://github.com/chizo-gov/gov-product-cop/wiki/December-2023-Product-Management-CoP-First-Meeting-(Demo))
 
 ## What we do
 Throughout the year, the community provides training and hosts product management related events. Our community offers support and answers to members’ questions.
