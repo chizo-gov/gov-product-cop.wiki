@@ -8,7 +8,7 @@ The Product Management Community of Practice (PMCoP) brings together government 
 * Provide a supportive product manager network across government.
 
 ## Upcoming events
-January 2024
+[January 2024](https://github.com/chizo-gov/gov-product-cop/wiki/January-2024-Unlocking-CX-Transformation)
 
 ## Past events
 [December 2023](https://github.com/chizo-gov/gov-product-cop/wiki/December-2023-Product-Management-CoP-First-Meeting-(Demo))
